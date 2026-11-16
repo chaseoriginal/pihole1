@@ -1,7 +1,7 @@
 services:
   pihole:
     container_name: ${CONTAINER_NAME}
-    image: pihole/pihole:2026.10.1
+    image: pihole/pihole:2026.11.0
     ports:
     - ${IP}:${dns_port}:${dns_port}/tcp
     - ${IP}:${dns_port}:${dns_port}/udp
